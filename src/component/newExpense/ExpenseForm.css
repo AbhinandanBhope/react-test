@@ -1,0 +1,71 @@
+/* MAIN WRAPPER FOR INPUT FIELDS */
+.new-expense__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 20px;
+  background: #f7f9fc;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+}
+
+/* EACH INPUT BLOCK */
+.new-expense__control {
+  display: flex;
+  flex-direction: column;
+  width: 32%;
+  min-width: 200px;
+}
+
+/* LABEL STYLING */
+.new-expense__control label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* INPUT STYLING */
+.new-expense__control input {
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #d0d6e1;
+  outline: none;
+  transition: border 0.25s ease, box-shadow 0.25s ease;
+}
+
+.new-expense__control input:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 5px rgba(78, 115, 223, 0.4);
+}
+
+/* SUBMIT BUTTON AREA */
+.new-expense__actions {
+  text-align: right;
+  padding: 0 20px;
+}
+
+/* SUBMIT BUTTON */
+.new-expense__actions button {
+  background: #4e73df;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+/* BUTTON HOVER */
+.new-expense__actions button:hover {
+  background: #3b59b3;
+  transform: translateY(-1px);
+}
+
+/* BUTTON ACTIVE */
+.new-expense__actions button:active {
+  background: #324b9a;
+  transform: translateY(1px);
+}

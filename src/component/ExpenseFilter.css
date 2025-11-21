@@ -1,0 +1,39 @@
+.filter-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.filter-control {
+  background: #ffffff;
+  padding: 14px 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-control label {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.filter-select {
+  padding: 8px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #dce1eb;
+  cursor: pointer;
+  outline: none;
+  transition: 0.2s;
+}
+
+.filter-select:hover {
+  border-color: #4e73df;
+}
+
+.filter-select:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 4px rgba(78, 115, 223, 0.4);
+}
